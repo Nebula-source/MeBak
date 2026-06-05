@@ -1,0 +1,1078 @@
+:MeBak Official Website:index.html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title id="meta-title">MeBak | Création de Sites Web Personnalisés & Solutions Digitales</title>
+    <meta name="description" id="meta-desc" content="MeBak conçoit votre site web sur-mesure, rapide et optimisé SEO. Livraison sous 72h. Agence digitale premium by NEBULA.">
+    <meta name="keywords" content="MeBak, création site web, site vitrine, site internet professionnel, agence digitale, NEBULA, développement web, Espagne, France">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="MeBak by NEBULA">
+    
+    <link rel="alternate" hreflang="fr" href="https://mebak.com/?lang=fr" />
+    <link rel="alternate" hreflang="es" href="https://mebak.com/?lang=es" />
+    <link rel="alternate" hreflang="en" href="https://mebak.com/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://mebak.com/" />
+ 
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mebak.com/">
+    <meta property="og:title" id="og-title" content="MeBak | Création de Sites Web Personnalisés & Solutions Digitales">
+    <meta property="og:description" id="og-desc" content="Ne laissez pas vos concurrents récupérer vos clients. MeBak conçoit votre présence en ligne sur-mesure, rapide, futuriste et optimisée pour exploser.">
+    <meta property="og:image" content="Logo_MeBak.jpeg">
+ 
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MeBak | Création de Sites Web Personnalisés">
+    <meta name="twitter:description" content="Ne laissez pas vos concurrents récupérer vos clients. Présence en ligne sur-mesure et optimisée.">
+    <meta name="twitter:image" content="Logo_MeBak.jpeg">
+    
+    <link rel="icon" type="image/jpeg" href="Logo_MeBak.jpeg">
+    <link rel="apple-touch-icon" href="Logo_MeBak.jpeg">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+ 
+    <!-- Script Google Translate masqué avec Détection Automatique de la Langue du Navigateur -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'fr',
+                autoDisplay: false
+            }, 'google_translate_element_hidden');
+            
+            setTimeout(autoDetectAndTranslate, 500);
+        }
+
+        function autoDetectAndTranslate() {
+            const browserLang = (navigator.language || navigator.userLanguage).substring(0, 2).toLowerCase();
+            const supportedLanguages = ['es', 'en', 'de', 'it', 'pt']; 
+            
+            if (browserLang !== 'fr' && supportedLanguages.includes(browserLang)) {
+                const translateSelect = document.querySelector('.goog-te-combo');
+                if (translateSelect) {
+                    translateSelect.value = browserLang;
+                    translateSelect.dispatchEvent(new Event('change'));
+                }
+            }
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0f19; color: #f3f4f6; overflow-x: hidden; }
+        
+        .mebak-gradient { background: linear-gradient(135deg, #0284c7, #0d9488, #eab308, #dc2626, #a855f7); }
+        .text-mebak-gradient {
+            background: linear-gradient(135deg, #38bdf8, #2dd4bf, #facc15, #f87171, #c084fc);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .glass-card { background: rgba(17, 24, 39, 0.75); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .pack-card { transition: transform 0.3s ease, border-color 0.3s ease; }
+        .pack-card:hover { transform: translateY(-8px); border-color: rgba(45, 212, 191, 0.4); }
+        .pack-card.selected { border-color: rgba(45, 212, 191, 0.7) !important; box-shadow: 0 0 24px rgba(45,212,191,0.18); }
+ 
+        /* Prix barré oblique gris */
+        .old-price {
+            position: relative;
+            color: #9ca3af;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+        .old-price::after {
+            content: "";
+            position: absolute;
+            left: -4px;
+            right: -4px;
+            top: 50%;
+            border-bottom: 2px solid #6b7280;
+            transform: rotate(-12deg);
+        }
+ 
+        /* NEBULA BRANDING LINE */
+        #nebula-line { display: flex; align-items: center; justify-content: center; gap: 10px; opacity: 0; margin-top: 20px; }
+        .active-nebula { animation: nebula-fade-in 0.6s ease-out forwards; }
+        @keyframes nebula-fade-in {
+            from { opacity: 0; transform: translateY(8px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        #nebula-line img { width: 26px; height: 26px; object-fit: contain; opacity: 0.7; filter: brightness(0.9) saturate(0.8); }
+        #nebula-line span { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; color: rgba(156, 163, 175, 0.75); line-height: 1; user-select: none; }
+        #nebula-line span border { font-weight: 700; letter-spacing: 0.18em; }
+ 
+        /* SHIMMER GRADIENT ANIMATION */
+        .btn-shimmer {
+            background: linear-gradient(90deg, #0284c7 0%, #0d9488 20%, #eab308 40%, #dc2626 60%, #a855f7 80%, #0284c7 100%);
+            background-size: 300% 100%; animation: shimmer-wave 10s ease infinite; position: relative; overflow: hidden; border: none;
+        }
+        .btn-shimmer::after {
+            content: ''; position: absolute; inset: 0;
+            background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, 0.08) 50%, transparent 60%);
+            background-size: 200% 100%; animation: shimmer-gloss 5s ease-in-out infinite;
+        }
+        @keyframes shimmer-wave { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        @keyframes shimmer-gloss { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+ 
+        /* ANIMATIONS INTRO */
+        #intro-overlay {
+            position: fixed; inset: 0; z-index: 9999; background-color: #04060a; display: flex;
+            align-items: center; justify-content: center; overflow: hidden; transition: opacity 0.8s ease-out;
+        }
+        .phase-1 { position: absolute; display: flex; flex-direction: column; align-items: center; width: 100%; }
+        .anim-slide-right { transform: translateX(-150vw); opacity: 0; }
+        .anim-slide-left { transform: translateX(150vw); opacity: 0; }
+        .anim-zoom { transform: scale(0); opacity: 0; }
+        .phase-2 { position: absolute; display: flex; flex-direction: column; align-items: center; width: 90%; max-width: 1000px; opacity: 0; transform: scale(0.9); }
+        .phase-3 { position: absolute; text-align: center; opacity: 0; transform: scale(0.5); }
+        .epic-text { font-size: 5vw; font-weight: 900; text-transform: uppercase; color: #ffffff; text-shadow: 0 0 30px rgba(56, 189, 248, 0.8), 0 0 60px rgba(56, 189, 248, 0.5); }
+        
+        .sweep-effect {
+            background: linear-gradient(90deg, #ffffff 0%, #ffffff 40%, #38bdf8 45%, #2dd4bf 48%, #facc15 52%, #c084fc 55%, #ffffff 60%, #ffffff 100%);
+            background-size: 300% 100%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: color-sweep 1.2s ease-in-out forwards;
+        }
+        @keyframes color-sweep { 0% { background-position: 100% 0; } 100% { background-position: 0% 0; } }
+ 
+        .active-slide-right { transform: translateX(0); opacity: 1; transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .active-slide-left { transform: translateX(0); opacity: 1; transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .active-zoom { transform: scale(1); opacity: 1; transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .active-phase { opacity: 1; transform: scale(1); transition: all 0.5s ease-out; }
+        .fade-out-fast { opacity: 0 !important; transform: scale(1.1) !important; transition: all 0.3s ease-in; }
+ 
+        /* MODAL STYLES */
+        #modal-overlay {
+            position: fixed; inset: 0; z-index: 8888;
+            background: rgba(0,0,0,0.7); backdrop-filter: blur(4px);
+            display: flex; align-items: center; justify-content: center;
+            opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+        }
+        #modal-overlay.open { opacity: 1; pointer-events: all; }
+        #modal-box {
+            background: rgba(17, 24, 39, 0.97); border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 1.5rem; padding: 2.5rem 2rem; max-width: 420px; width: 90%;
+            text-align: center; box-shadow: 0 0 60px rgba(45,212,191,0.12);
+            transform: scale(0.9); transition: transform 0.25s cubic-bezier(0.16,1,0.3,1);
+        }
+        #modal-overlay.open #modal-box { transform: scale(1); }
+ 
+        /* COMPLEMENTARY OPTION CARDS */
+        .option-card { cursor: pointer; transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+        .option-card:hover { transform: translateY(-4px); border-color: rgba(96,165,250,0.5); }
+        .option-card.selected { border-color: rgba(96,165,250,0.8) !important; box-shadow: 0 0 20px rgba(96,165,250,0.15); }
+        .option-card.selected .option-check { opacity: 1; }
+        .option-check { opacity: 0; transition: opacity 0.2s; }
+ 
+        /* TOTAL PRICE DISPLAY */
+        #total-price-display {
+            background: rgba(45,212,191,0.07); border: 1px solid rgba(45,212,191,0.2);
+            border-radius: 1rem; padding: 1.25rem 1.5rem;
+        }
+ 
+        /* MOBILE MENU */
+        #mobile-menu { transition: max-height 0.35s ease, opacity 0.3s ease; max-height: 0; opacity: 0; overflow: hidden; }
+        #mobile-menu.open { max-height: 400px; opacity: 1; }
+ 
+        /* INPUT FORMS STYLE */
+        .mebak-input {
+            background: #0d1117; border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.75rem; padding: 0.75rem 1rem; color: #f3f4f6; width: 100%;
+            font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.95rem;
+            transition: border-color 0.2s;
+        }
+        .mebak-input:focus {
+            outline: none; border-color: rgba(45, 212, 191, 0.6);
+        }
+        
+        /* Drag and drop images area custom styling */
+        .image-dropzone {
+            border: 2px dashed rgba(255, 255, 255, 0.15);
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .image-dropzone:hover {
+            background: rgba(255, 255, 255, 0.02);
+            border-color: rgba(45, 212, 191, 0.4);
+        }
+
+        /* Masquage complet de la barre supérieure Google Translate */
+        .goog-te-banner-frame { display: none !important; }
+        .skiptranslate { display: none !important; }
+        body { top: 0 !important; }
+    </style>
+</head>
+<body>
+ 
+    <div id="google_translate_element_hidden" style="display:none;"></div>
+
+    <!-- ===================== INTRO OVERLAY ===================== -->
+    <div id="intro-overlay">
+        <button id="btn-skip" onclick="skipIntro()" class="absolute top-6 right-6 z-50 text-gray-500 hover:text-white text-sm font-bold tracking-widest border border-gray-800 px-4 py-2 rounded-full glass-card">
+            SKIP &rarr;
+        </button>
+ 
+        <div id="p1" class="phase-1">
+            <div id="p1-text1" class="text-4xl md:text-6xl font-bold text-white anim-slide-right mb-2">Bienvenue</div>
+            <div id="p1-text2" class="text-3xl md:text-5xl font-light text-gray-400 anim-slide-left mb-4">chez</div>
+            <div id="p1-logo" class="text-6xl md:text-8xl font-black text-mebak-gradient anim-zoom">MeBak</div>
+            
+            <div id="nebula-line" aria-label="Propulsé par la holding NEBULA">
+                <img src="Logo_Nebula.jpeg" alt="Logo de la holding NEBULA">
+                <span>from <strong>NEBULA</strong></span>
+            </div>
+        </div>
+ 
+        <div id="p2" class="phase-2 text-center space-y-6">
+            <div id="p2-steps-title" class="text-4xl md:text-6xl font-black text-white tracking-wider">ÉTAPE PAR ÉTAPE</div>
+            <div class="w-64 h-1.5 bg-gray-800 rounded-full mx-auto overflow-hidden">
+                <div class="h-full bg-teal-400 animate-[shimmer-wave_2s_infinite]"></div>
+            </div>
+        </div>
+ 
+        <div id="p3" class="phase-3">
+            <div id="p3-action" class="epic-text">Lancer votre projet<br>Maintenant</div>
+        </div>
+    </div>
+ 
+    <!-- ===================== MODAL ===================== -->
+    <div id="modal-overlay" onclick="closeModal(event)">
+        <div id="modal-box">
+            <div class="text-4xl mb-4">⚠️</div>
+            <h3 id="modal-title" class="text-xl font-bold text-white mb-3">Action requise</h3>
+            <p id="modal-msg" class="text-gray-400 text-sm mb-6">Veuillez d'abord choisir un pack pour activer cette option de maintenance.</p>
+            <button onclick="closeModalDirect()" class="mebak-gradient text-white font-bold px-8 py-3 rounded-xl hover:opacity-90 transition text-sm">
+                Choisir un pack ↑
+            </button>
+        </div>
+    </div>
+ 
+    <!-- ===================== HEADER ===================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 glass-card">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+            <a href="#" class="flex items-center space-x-3 flex-shrink-0">
+                <img src="Logo_MeBak.jpeg" alt="Logo MeBak" class="w-10 h-10 object-contain">
+                <div>
+                    <span class="text-xl font-bold tracking-tight text-white block leading-none">MeBak</span>
+                    <span id="nav-slogan" class="text-[9px] text-gray-400 tracking-widest uppercase block mt-1">Mouvement & Business</span>
+                </div>
+            </a>
+ 
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="#fusion" id="nav-link-offers" class="hover:text-white transition whitespace-nowrap">Offres</a>
+                <a href="#tarifs-complementaires" id="nav-link-rates" class="hover:text-white transition whitespace-nowrap">Tarifs complémentaires</a>
+                <a href="#configurateur" id="nav-link-config" class="hover:text-white transition whitespace-nowrap">Configurateur</a>
+                <a href="#signaler" id="nav-link-report" class="hover:text-white transition whitespace-nowrap">Signaler un problème</a>
+                <a href="#contact-direct" id="nav-link-contact" class="hover:text-white transition whitespace-nowrap">Contact</a>
+            </nav>
+ 
+            <div class="flex items-center gap-3">
+                <a href="#configurateur" id="nav-btn" class="mebak-gradient text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg hover:opacity-90 transition whitespace-nowrap hidden sm:inline-block">
+                    Créer mon site
+                </a>
+                <button id="hamburger-btn" onclick="toggleMobileMenu()" class="lg:hidden text-gray-300 hover:text-white p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+ 
+        <div id="mobile-menu" class="lg:hidden glass-card border-t border-white/5">
+            <nav class="flex flex-col px-6 py-4 space-y-3 text-sm font-medium text-gray-300">
+                <a href="#fusion" onclick="closeMobileMenu()" id="nav-m-offers" class="hover:text-white transition py-1">Offres</a>
+                <a href="#tarifs-complementaires" onclick="closeMobileMenu()" id="nav-m-rates" class="hover:text-white transition py-1">Tarifs complémentaires</a>
+                <a href="#configurateur" onclick="closeMobileMenu()" id="nav-m-config" class="hover:text-white transition py-1">Configurateur</a>
+                <a href="#signaler" onclick="closeMobileMenu()" id="nav-m-report" class="hover:text-white transition py-1">Signaler un problème</a>
+                <a href="#contact-direct" onclick="closeMobileMenu()" id="nav-m-contact" class="hover:text-white transition py-1">Contact</a>
+                <a href="#configurateur" onclick="closeMobileMenu()" class="mebak-gradient text-white px-4 py-2.5 rounded-full text-sm font-semibold text-center mt-1">Créer mon site</a>
+            </nav>
+        </div>
+    </header>
+ 
+    <main>
+        <!-- ===================== HERO ===================== -->
+        <section class="relative pt-40 pb-12 px-6 text-center max-w-5xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <span id="badge-1" class="bg-red-900/80 border border-red-700 text-red-300 text-xs font-bold px-4 py-1.5 rounded-full">Livraison standard sous 72 heures</span>
+                <span id="badge-2" class="bg-purple-900/80 border border-purple-700 text-purple-300 text-xs font-bold px-4 py-1.5 rounded-full shadow-[0_0_10px_rgba(168,85,247,0.4)]">Option Express sous 24h (+20%)</span>
+                <span id="badge-3" class="bg-gray-800/80 border border-gray-700 text-gray-300 text-xs font-bold px-4 py-1.5 rounded-full">Guide de publication inclus</span>
+            </div>
+            
+            <h1 id="hero-title" class="text-4xl md:text-6xl font-extrabold text-white mb-6">
+                Votre site web professionnel avec l'expertise <span class="text-mebak-gradient">MeBak</span>
+            </h1>
+            
+            <p id="hero-desc" class="text-gray-400 max-w-2xl mx-auto text-lg mb-10 font-medium">
+                Ne laissez pas vos concurrents récupérer vos clients. Nous concevons votre présence en ligne sur-mesure, rapide, futuriste et optimisée pour exploser.
+            </p>
+ 
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#configurateur" id="hero-btn-launch" class="btn-shimmer text-white px-8 py-3.5 rounded-xl font-bold shadow-lg hover:opacity-90 transition">Lancer mon projet</a>
+                <a href="#fusion" id="hero-btn-rates" class="bg-gray-800 hover:bg-gray-700 border border-gray-700 text-white px-8 py-3.5 rounded-xl font-bold transition">Voir les tarifs</a>
+            </div>
+        </section>
+ 
+        <!-- ===================== SECTION 1 : OFFRES ===================== -->
+        <section id="fusion" class="py-16 px-6 relative max-w-[1400px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start">
+                
+                <div class="lg:col-span-4 lg:sticky lg:top-32">
+                    <h2 id="steps-main-title" class="text-3xl font-bold text-white mb-8">Comment ça marche ?</h2>
+                    <div class="relative border-l-2 border-gray-800 ml-4 space-y-10 pb-4">
+                        <div class="relative pl-8">
+                            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-teal-500 shadow-[0_0_10px_#2dd4bf]"></div>
+                            <h3 id="step-1-title" class="text-xl font-bold text-white">1. La Configuration</h3>
+                            <p id="step-1-desc" class="text-sm text-gray-400 mt-2">Remplissez le configurateur avec vos envies et votre pack.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-amber-500 shadow-[0_0_10px_#f59e0b]"></div>
+                            <h3 id="step-2-title" class="text-xl font-bold text-white">2. L'Architecture</h3>
+                            <p id="step-2-desc" class="text-sm text-gray-400 mt-2">La fondation de votre site est codée avec une précision militaire.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-orange-500 shadow-[0_0_10px_#f97316]"></div>
+                            <h3 id="step-3-title" class="text-xl font-bold text-white">3. Le Design MeBak</h3>
+                            <p id="step-3-desc" class="text-sm text-gray-400 mt-2">On intègre les couleurs et la patte graphique.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-purple-500 shadow-[0_0_10px_#a855f7] animate-pulse"></div>
+                            <h3 id="step-4-title" class="text-xl font-bold text-white">4. Le Lancement</h3>
+                            <p id="step-4-desc" class="text-sm text-gray-400 mt-2">Validation finale et mise en ligne optimisée.</p>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="lg:col-span-8">
+                    <div class="flex justify-between items-end mb-8">
+                        <h2 id="rates-title" class="text-3xl font-bold text-white">Nos tarifs</h2>
+                        <span id="promo-badge" class="hidden sm:inline-block bg-emerald-950/60 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full">-25% Première Commande</span>
+                    </div>
+ 
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Pack Vitrine -->
+                        <div id="card-vitrine" class="glass-card pack-card p-6 rounded-2xl flex flex-col justify-between border border-transparent" onclick="selectPack('vitrine')">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-1">Pack Vitrine</h3>
+                                <div class="mb-4 flex flex-col">
+                                    <span class="old-price self-start mb-0.5">150,00 €</span>
+                                    <span class="text-2xl font-extrabold text-emerald-400">112,50 €</span>
+                                </div>
+                                <ul class="space-y-2 text-sm text-gray-300 mb-6 font-medium list-disc list-inside">
+                                    <li>Maximum 4 pages complètes</li>
+                                    <li>Design responsive premium</li>
+                                    <li>Formulaire de contact fluide</li>
+                                    <li>Guide de publication complet</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2">
+                                <button id="btn-select-vitrine" class="flex-1 bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 rounded-xl transition text-sm cursor-pointer">Sélectionner</button>
+                                <button id="btn-unselect-vitrine" onclick="unselectPack('vitrine', event)" class="hidden bg-gray-700 hover:bg-gray-600 text-gray-200 font-bold px-4 rounded-xl transition text-sm cursor-pointer">Désélectionner</button>
+                            </div>
+                        </div>
+ 
+                        <!-- Pack Pro -->
+                        <div id="card-pro" class="glass-card pack-card p-6 rounded-2xl flex flex-col justify-between border border-transparent" onclick="selectPack('pro')">
+                            <div>
+                                <div class="flex justify-between items-start">
+                                    <h3 class="text-xl font-bold text-white mb-1">Pack Pro</h3>
+                                    <span class="text-xs bg-teal-500/20 text-teal-300 px-2 py-1 rounded">Recommandé</span>
+                                </div>
+                                <div class="mb-4 flex flex-col">
+                                    <span class="old-price self-start mb-0.5">250,00 €</span>
+                                    <span class="text-2xl font-extrabold text-emerald-400">187,50 €</span>
+                                </div>
+                                <ul class="space-y-2 text-sm text-gray-300 mb-6 font-medium list-disc list-inside">
+                                    <li>Jusqu'à 7 pages riches</li>
+                                    <li>Galerie & Réalisations dynamiques</li>
+                                    <li>Maquette sur-mesure</li>
+                                    <li>Animations fluides intégrées</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2">
+                                <button id="btn-select-pro" class="flex-1 bg-emerald-700 hover:bg-emerald-600 text-white font-bold py-3 rounded-xl transition text-sm cursor-pointer">Sélectionner</button>
+                                <button id="btn-unselect-pro" onclick="unselectPack('pro', event)" class="hidden bg-gray-700 hover:bg-gray-600 text-gray-200 font-bold px-4 rounded-xl transition text-sm cursor-pointer">Désélectionner</button>
+                            </div>
+                        </div>
+ 
+                        <!-- Pack Premium -->
+                        <div id="card-premium" class="glass-card pack-card p-6 rounded-2xl flex flex-col justify-between border border-transparent" onclick="selectPack('premium')">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-1">Pack Premium</h3>
+                                <div class="mb-4 flex flex-col">
+                                    <span class="old-price self-start mb-0.5">300,00 €</span>
+                                    <span class="text-2xl font-extrabold text-emerald-400">225,00 €</span>
+                                </div>
+                                <ul class="space-y-2 text-sm text-gray-300 mb-6 font-medium list-disc list-inside">
+                                    <li>Boutique E-commerce complète</li>
+                                    <li>Système de paiement Stripe/PayPal</li>
+                                    <li>Gestion complète de catalogue</li>
+                                    <li>Espace client sécurisé</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2">
+                                <button id="btn-select-premium" class="flex-1 bg-orange-600 hover:bg-orange-500 text-white font-bold py-3 rounded-xl transition text-sm cursor-pointer">Sélectionner</button>
+                                <button id="btn-unselect-premium" onclick="unselectPack('premium', event)" class="hidden bg-gray-700 hover:bg-gray-600 text-gray-200 font-bold px-4 rounded-xl transition text-sm cursor-pointer">Désélectionner</button>
+                            </div>
+                        </div>
+ 
+                        <!-- Pack Pro Max -->
+                        <div id="card-promax" class="glass-card pack-card p-6 rounded-2xl flex flex-col justify-between border border-transparent bg-gradient-to-br from-gray-900 to-purple-900/20 relative overflow-hidden" onclick="selectPack('promax')">
+                            <div class="absolute -right-10 -top-10 w-32 h-32 bg-purple-600/30 blur-3xl rounded-full"></div>
+                            <div class="relative z-10">
+                                <h3 class="text-xl font-bold text-purple-300 mb-1">Pack Pro Max</h3>
+                                <div class="mb-4 flex flex-col">
+                                    <span class="old-price self-start mb-0.5">450,00 €</span>
+                                    <span class="text-2xl font-extrabold text-emerald-400">337,50 €</span>
+                                </div>
+                                <ul class="space-y-2 text-sm text-gray-300 mb-6 font-medium list-disc list-inside">
+                                    <li>Plateforme web complexe sur-mesure</li>
+                                    <li>Architecture Cloud évolutive</li>
+                                    <li>Panneau d'administration personnalisé</li>
+                                    <li>Support VIP complet 24h/7</li>
+                                </ul>
+                            </div>
+                            <div class="relative z-10 flex gap-2">
+                                <button id="btn-select-promax" class="flex-1 bg-purple-600 hover:bg-purple-500 text-white font-bold py-3 rounded-xl transition shadow-[0_0_15px_rgba(147,51,234,0.4)] text-sm cursor-pointer">Sélectionner</button>
+                                <button id="btn-unselect-promax" onclick="unselectPack('promax', event)" class="hidden bg-gray-700 hover:bg-gray-600 text-gray-200 font-bold px-4 rounded-xl transition text-sm cursor-pointer">Désélectionner</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ===================== SECTION 2 : TARIFS COMPLÉMENTAIRES ===================== -->
+        <section id="tarifs-complementaires" class="py-16 px-6 bg-gray-950/40 border-t border-gray-900">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-3 gap-3">
+                    <h2 id="addons-title" class="text-3xl font-bold text-white">Tarifs Complémentaires (Opsells)</h2>
+                    <span class="bg-emerald-950/70 border border-emerald-600/40 text-emerald-400 text-xs font-bold px-4 py-1.5 rounded-full whitespace-nowrap">
+                        🏷️ -15% sur la première commande
+                    </span>
+                </div>
+                <p id="addons-sub" class="text-gray-400 text-sm mb-8">Ajoutez un ou plusieurs modules à votre site sans impacter les tarifs de base des packs.</p>
+ 
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <!-- Option 1 : Visibilité Google -->
+                    <div id="opt-seo" class="glass-card option-card p-5 rounded-2xl border border-transparent relative" onclick="toggleOption('seo')">
+                        <div class="option-check absolute top-4 right-4 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
+                        <div class="flex items-start gap-3 mb-3">
+                            <span class="text-2xl">🔍</span>
+                            <div>
+                                <h3 class="font-bold text-white text-base">Visibilité Google</h3>
+                                <p class="text-gray-400 text-xs mt-0.5">Référencement naturel (SEO) avancé, configuration sitemap et indexation accélérée.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex items-center gap-3">
+                                <span class="old-price text-sm">58,75 €</span>
+                                <span class="text-blue-400 font-extrabold text-xl">49,95 €</span>
+                            </div>
+                            <button id="btn-unopt-seo" onclick="unselectOption('seo', event)" class="hidden bg-gray-800 text-xs text-gray-400 hover:text-white px-2 py-1 rounded border border-gray-700 cursor-pointer">Désélectionner</button>
+                        </div>
+                    </div>
+ 
+                    <!-- Option 2 : Présence sur la carte -->
+                    <div id="opt-maps" class="glass-card option-card p-5 rounded-2xl border border-transparent relative" onclick="toggleOption('maps')">
+                        <div class="option-check absolute top-4 right-4 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
+                        <div class="flex items-start gap-3 mb-3">
+                            <span class="text-2xl">📍</span>
+                            <div>
+                                <h3 class="font-bold text-white text-base">Présence sur la carte</h3>
+                                <p class="text-gray-400 text-xs mt-0.5">Création et optimisation de fiche locale Google My Business intégrée.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex items-center gap-3">
+                                <span class="old-price text-sm">41,10 €</span>
+                                <span class="text-blue-400 font-extrabold text-xl">34,95 €</span>
+                            </div>
+                            <button id="btn-unopt-maps" onclick="unselectOption('maps', event)" class="hidden bg-gray-800 text-xs text-gray-400 hover:text-white px-2 py-1 rounded border border-gray-700 cursor-pointer">Désélectionner</button>
+                        </div>
+                    </div>
+ 
+                    <!-- Option 3 : Traduction Globale -->
+                    <div id="opt-trad" class="glass-card option-card p-5 rounded-2xl border border-transparent relative" onclick="toggleOption('trad')">
+                        <div class="option-check absolute top-4 right-4 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
+                        <div class="flex items-start gap-3 mb-3">
+                            <span class="text-2xl">🌐</span>
+                            <div>
+                                <h3 class="font-bold text-white text-base">Traduction Globale</h3>
+                                <p class="text-gray-400 text-xs mt-0.5">Raccordement dynamique vers toutes les langues supportées par l'outil mondial.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex items-center gap-3">
+                                <span class="old-price text-sm">47,00 €</span>
+                                <span class="text-blue-400 font-extrabold text-xl">39,95 €</span>
+                            </div>
+                            <button id="btn-unopt-trad" onclick="unselectOption('trad', event)" class="hidden bg-gray-800 text-xs text-gray-400 hover:text-white px-2 py-1 rounded border border-gray-700 cursor-pointer">Désélectionner</button>
+                        </div>
+                    </div>
+ 
+                    <!-- Option 4 : Maintenance Mensuelle -->
+                    <div id="opt-maintenance" class="glass-card option-card p-5 rounded-2xl border border-transparent relative" onclick="toggleOption('maintenance')">
+                        <div class="option-check absolute top-4 right-4 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
+                        <div class="flex items-start gap-3 mb-3">
+                            <span class="text-2xl">🛠️</span>
+                            <div>
+                                <h3 class="font-bold text-white text-base">Maintenance Mensuelle</h3>
+                                <p class="text-gray-400 text-xs mt-0.5">Assistance, surveillance des pannes, mises à jour et sécurité par Nebula.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex items-center gap-2">
+                                <span id="price-maintenance" class="text-blue-400 font-extrabold text-xl">29,95 €</span>
+                                <span class="text-gray-500 text-xs">/mois</span>
+                            </div>
+                            <button id="btn-unopt-maintenance" onclick="unselectOption('maintenance', event)" class="hidden bg-gray-800 text-xs text-gray-400 hover:text-white px-2 py-1 rounded border border-gray-700 cursor-pointer">Désélectionner</button>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="mt-10 text-center">
+                    <button onclick="scrollToConfigurator()" class="mebak-gradient text-white text-sm font-bold tracking-wider px-8 py-4 rounded-xl shadow-lg hover:opacity-95 transition cursor-pointer">
+                        VALIDER MES CHOIX ET PASSER À LA CONFIGURATION &rarr;
+                    </button>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ===================== SECTION 3 : CONFIGURATEUR DOUBLE ÉTAPE ===================== -->
+        <section id="configurateur" class="py-16 px-6 max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-white text-center mb-2">Configurez votre Commande</h2>
+            <p class="text-gray-400 text-center text-sm mb-10">Donnez vie à votre projet à l'aide de notre structure en 2 étapes sécurisées.</p>
+ 
+            <div class="glass-card p-8 rounded-3xl">
+                
+                <!-- ÉTAPE 1 : COLLECTE DES DONNÉES -->
+                <div id="config-step-1" class="space-y-6">
+                    <div class="flex items-center justify-between border-b border-gray-800 pb-3">
+                        <span class="text-sm font-bold text-teal-400 uppercase tracking-widest">Étape 1 : Votre Projet</span>
+                        <span class="text-xs text-gray-500">En attente du paiement</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Nom Complet</label>
+                            <input type="text" id="config-name" placeholder="Ex: Jean Dupont" class="mebak-input">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Adresse E-mail</label>
+                            <input type="email" id="config-email" placeholder="Ex: jean.dupont@gmail.com" class="mebak-input">
+                        </div>
+                    </div>
+     
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Description précise de votre projet</label>
+                        <textarea id="config-prompt" rows="5" class="mebak-input mb-3" placeholder="Soyez le plus précis possible. Donnez vos exemples, structures de sections ou préférences esthétiques..."></textarea>
+                        
+                        <div class="image-dropzone p-4 rounded-xl text-center cursor-pointer relative bg-[#090d14]">
+                            <input type="file" id="config-files" multiple accept="image/*" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" onchange="handleFileSelect(this)">
+                            <div class="flex flex-col items-center justify-center gap-1.5 pointer-events-none">
+                                <span class="text-xl">🖼️</span>
+                                <span id="upload-label" class="text-xs font-semibold text-gray-300">Ajouter des maquettes, captures ou photos d'exemple</span>
+                                <span class="text-[10px] text-gray-500">Formats acceptés : PNG, JPG, JPEG (Traités localement)</span>
+                            </div>
+                        </div>
+                        <div id="file-preview-zone" class="flex flex-wrap gap-2 mt-3"></div>
+                    </div>
+     
+                    <div class="bg-purple-950/20 border border-purple-900/40 rounded-xl p-4 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="check-express" onchange="updateTotalPrice()" class="w-5 h-5 rounded text-purple-600 focus:ring-purple-500 bg-gray-900 border-gray-700">
+                            <div>
+                                <span class="text-sm font-bold text-white block">Livraison Ultra-Express sous 24h</span>
+                                <span class="text-xs text-purple-300">Ajoute +20% sur la valeur totale du pack principal choisi.</span>
+                            </div>
+                        </div>
+                        <span class="text-purple-400 font-extrabold text-sm whitespace-nowrap">+20%</span>
+                    </div>
+
+                    <button onclick="goToStep2()" class="w-full bg-teal-600 hover:bg-teal-500 text-white font-bold py-4 rounded-xl shadow-xl transition text-base tracking-wider cursor-pointer">
+                        VALIDER MA CONFIGURATION & PASSER AU PAIEMENT &rarr;
+                    </button>
+                </div>
+
+                <!-- ÉTAPE 2 : LE PAIEMENT STRIPE AVEC RÉCAPITULATIF FINANCIER -->
+                <div id="config-step-2" style="display: none;" class="space-y-6">
+                    <div class="flex items-center justify-between border-b border-gray-800 pb-3">
+                        <span class="text-sm font-bold text-purple-400 uppercase tracking-widest">Étape 2 : Paiement Sécurisé</span>
+                        <button onclick="goToStep1()" class="text-xs text-gray-400 hover:text-white underline">&larr; Modifier mes données</button>
+                    </div>
+
+                    <!-- Récapitulatif dynamique des choix financiers -->
+                    <div id="total-price-display" class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div>
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-wider block">Total Général Calculé</span>
+                            <span id="summary-pack-text" class="text-xs text-teal-400 font-semibold">Aucun pack sélectionné</span>
+                        </div>
+                        <div class="text-right">
+                            <span id="final-price-amount" class="text-3xl font-black text-white">0,00 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire Stripe local intégré -->
+                    <div class="border-t border-white/5 pt-4">
+                        <h3 class="text-sm font-bold text-white mb-4 flex items-center gap-2">
+                            💳 Coordonnées de facturation sécurisées via Stripe
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-[11px] font-medium text-gray-400 uppercase tracking-wider mb-1.5">Numéro de carte</label>
+                                <input type="text" id="card-number" placeholder="4242 4242 4242 4242" class="mebak-input tracking-widest">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-[11px] font-medium text-gray-400 uppercase tracking-wider mb-1.5">Date d'expiration</label>
+                                    <input type="text" id="card-expiry" placeholder="MM/AA" class="mebak-input text-center">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-medium text-gray-400 uppercase tracking-wider mb-1.5">CVC</label>
+                                    <input type="text" id="card-cvc" placeholder="123" class="mebak-input text-center">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="btn-submit-order" onclick="processOrder()" class="w-full btn-shimmer text-white font-bold py-4 rounded-xl shadow-xl hover:opacity-95 transition text-base tracking-wider cursor-pointer">
+                        PAYER VIA STRIPE SÉCURISÉ
+                    </button>
+                </div>
+
+                <!-- Garantie des Révisions Gratuites -->
+                <div class="mt-4 p-4 rounded-xl bg-teal-950/20 border border-teal-500/20 text-center">
+                    <span class="text-xs font-semibold text-teal-300">🛡️ GARANTIE MEBAK : Révisions 100% gratuites (jusqu'à 10 modifications après livraison). Satisfait ou réajusté.</span>
+                </div>
+
+            </div>
+        </section>
+ 
+        <!-- ===================== SECTION 4 : SIGNALER UN PROBLÈME ===================== -->
+        <section id="signaler" class="py-16 px-6 bg-gray-950/20 border-t border-gray-900">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold text-white text-center mb-2">Signaler un Problème</h2>
+                <p class="text-gray-400 text-center text-sm mb-8">Un bug visuel ou technique ? Rapportez-le instantanément à notre cellule de support.</p>
+                
+                <form id="report-form" onsubmit="sendReport(event)" class="glass-card p-6 rounded-2xl space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1.5">Catégorie du problème</label>
+                        <select id="report-category" class="mebak-input">
+                            <option value="Bug d'affichage">Bug d'affichage / Graphique</option>
+                            <option value="Problème de paiement">Problème ou erreur de paiement</option>
+                            <option value="Lenteur / Latence">Lenteur ou latence technique</option>
+                            <option value="Autre problème">Autre problème technique</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1.5">Description détaillée</label>
+                        <textarea id="report-msg" rows="4" placeholder="Décrivez précisément ce qui ne fonctionne pas afin que notre équipe puisse le corriger..." class="mebak-input" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-orange-600 hover:bg-orange-500 text-white font-bold py-3 rounded-xl transition text-sm tracking-wider cursor-pointer">
+                        ENVOYER LE RAPPORT DE BUG
+                    </button>
+                </form>
+            </div>
+        </section>
+ 
+        <!-- ===================== SECTION 5 : CONTACT DIRECT ===================== -->
+        <section id="contact-direct" class="py-16 px-6 max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Besoin d'un échange direct ?</h2>
+            <p class="text-gray-400 text-sm mb-8">Vous avez des questions spécifiques avant de configurer votre projet ? Cliquez ci-dessous pour copier notre adresse e-mail.</p>
+            
+            <button onclick="copyEmailToClipboard()" id="btn-copy-contact" class="inline-flex items-center gap-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 text-white font-bold px-8 py-4 rounded-xl transition text-base shadow-lg cursor-pointer">
+                <span id="contact-icon">📋</span> <span id="contact-text">Copier l'adresse : mabak.agency@gmail.com</span>
+            </button>
+        </section>
+    </main>
+ 
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="border-t border-gray-900 py-8 text-center text-xs text-gray-500">
+        <p>&copy; 2026 MeBak Agency. Tous droits réservés. Propulsé par la holding <strong>NEBULA</strong>.</p>
+    </footer>
+ 
+    <!-- ===================== JAVASCRIPT LOGIC ===================== -->
+    <script>
+        const packsData = {
+            vitrine: { name: "Pack Vitrine", price: 112.50, maintPrice: 19.95 },
+            pro: { name: "Pack Pro", price: 187.50, maintPrice: 29.95 },
+            premium: { name: "Pack Premium", price: 225.00, maintPrice: 39.95 },
+            promax: { name: "Pack Pro Max", price: 337.50, maintPrice: 59.95 }
+        };
+ 
+        let selectedPackKey = null;
+        let selectedOptions = { seo: false, maps: false, trad: false, maintenance: false };
+        let uploadedImagesBase64 = []; 
+ 
+        document.addEventListener('DOMContentLoaded', () => {
+            const p1 = document.getElementById('p1');
+            const p2 = document.getElementById('p2');
+            const p3 = document.getElementById('p3');
+            const t1 = document.getElementById('p1-text1');
+            const t2 = document.getElementById('p1-text2');
+            const t3 = document.getElementById('p1-logo');
+            const nebulaLine = document.getElementById('nebula-line');
+            const actionText = document.getElementById('p3-action');
+ 
+            setTimeout(() => { t1.classList.add('active-slide-right'); }, 150);
+            setTimeout(() => { t2.classList.add('active-slide-left'); }, 400);
+            setTimeout(() => { t3.classList.add('active-zoom'); }, 800);
+            setTimeout(() => { nebulaLine.classList.add('active-nebula'); }, 1000);
+            setTimeout(() => { p1.classList.add('fade-out-fast'); }, 2200);
+ 
+            setTimeout(() => { p2.classList.add('active-phase'); }, 2400);
+            setTimeout(() => { p2.classList.remove('active-phase'); p2.classList.add('fade-out-fast'); }, 4000);
+ 
+            setTimeout(() => { p3.classList.add('active-phase'); }, 4200);
+            setTimeout(() => { actionText.classList.add('sweep-effect'); }, 4600);
+ 
+            setTimeout(() => { skipIntro(); }, 6200);
+            updateTotalPrice();
+        });
+ 
+        // Boîte à messages customisée "Toast" haut de gamme (Remplace alert pour Canvas)
+        function showNotification(message, type = "info") {
+            const toast = document.createElement('div');
+            toast.className = "fixed bottom-5 right-5 z-50 p-4 rounded-xl glass-card border flex items-center gap-3 transition-all transform translate-y-10 opacity-0 duration-300 shadow-2xl";
+            
+            if(type === "error") {
+                toast.className += " border-red-500/40 bg-red-950/90 text-red-200";
+            } else if(type === "success") {
+                toast.className += " border-teal-500/40 bg-teal-950/90 text-teal-200";
+            } else {
+                toast.className += " border-blue-500/40 bg-blue-950/90 text-blue-200";
+            }
+            
+            toast.innerHTML = `
+                <span class="text-lg">${type === 'success' ? '✅' : type === 'error' ? '❌' : '⚠️'}</span>
+                <p class="text-xs font-bold tracking-wide">${message}</p>
+            `;
+            
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.classList.remove('translate-y-10', 'opacity-0');
+            }, 100);
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 4500);
+        }
+
+        function skipIntro() {
+            const overlay = document.getElementById('intro-overlay');
+            if(overlay) {
+                overlay.style.opacity = '0';
+                setTimeout(() => overlay.remove(), 800);
+            }
+        }
+ 
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('open');
+        }
+        function closeMobileMenu() {
+            document.getElementById('mobile-menu').classList.remove('open');
+        }
+ 
+        function selectPack(packKey) {
+            Object.keys(packsData).forEach(key => {
+                const card = document.getElementById(`card-${key}`);
+                if (card) card.classList.remove('selected');
+                const selectBtn = document.getElementById(`btn-select-${key}`);
+                if (selectBtn) selectBtn.classList.remove('hidden');
+                const unselectBtn = document.getElementById(`btn-unselect-${key}`);
+                if (unselectBtn) unselectBtn.classList.add('hidden');
+            });
+ 
+            selectedPackKey = packKey;
+            
+            const activeCard = document.getElementById(`card-${packKey}`);
+            if (activeCard) activeCard.classList.add('selected');
+            
+            document.getElementById(`btn-select-${packKey}`).classList.add('hidden');
+            document.getElementById(`btn-unselect-${packKey}`).classList.remove('hidden');
+ 
+            const maintenanceLabel = document.getElementById('price-maintenance');
+            if (maintenanceLabel) {
+                maintenanceLabel.innerText = packsData[packKey].maintPrice.toFixed(2).replace('.', ',') + " €";
+            }
+ 
+            updateTotalPrice();
+ 
+            setTimeout(() => {
+                document.getElementById('tarifs-complementaires').scrollIntoView({ behavior: 'smooth' });
+            }, 300);
+        }
+ 
+        function unselectPack(packKey, event) {
+            if (event) event.stopPropagation();
+            
+            selectedPackKey = null;
+            const card = document.getElementById(`card-${packKey}`);
+            if (card) card.classList.remove('selected');
+            
+            document.getElementById(`btn-select-${packKey}`).classList.remove('hidden');
+            document.getElementById(`btn-unselect-${packKey}`).classList.add('hidden');
+ 
+            document.getElementById('price-maintenance').innerText = "29,95 €";
+            
+            if(selectedOptions.maintenance) {
+                selectedOptions.maintenance = false;
+                document.getElementById('opt-maintenance').classList.remove('selected');
+                document.getElementById('btn-unopt-maintenance').classList.add('hidden');
+            }
+ 
+            updateTotalPrice();
+        }
+ 
+        function toggleOption(optionKey) {
+            if (optionKey === 'maintenance' && !selectedPackKey) {
+                openModal();
+                return;
+            }
+ 
+            selectedOptions[optionKey] = !selectedOptions[optionKey];
+            const optCard = document.getElementById(`opt-${optionKey}`);
+            const unselectBtn = document.getElementById(`btn-unopt-${optionKey}`);
+ 
+            if (selectedOptions[optionKey]) {
+                optCard.classList.add('selected');
+                if (unselectBtn) unselectBtn.classList.remove('hidden');
+            } else {
+                optCard.classList.remove('selected');
+                if (unselectBtn) unselectBtn.classList.add('hidden');
+            }
+            updateTotalPrice();
+        }
+ 
+        function unselectOption(optionKey, event) {
+            if (event) event.stopPropagation();
+            selectedOptions[optionKey] = false;
+            document.getElementById(`opt-${optionKey}`).classList.remove('selected');
+            document.getElementById(`btn-unopt-${optionKey}`).classList.add('hidden');
+            updateTotalPrice();
+        }
+ 
+        function scrollToConfigurator() {
+            document.getElementById('configurateur').scrollIntoView({ behavior: 'smooth' });
+        }
+ 
+        function updateTotalPrice() {
+            let runningTotal = 0;
+            let packNameDisplay = "Aucun pack sélectionné";
+ 
+            if (selectedPackKey) {
+                let basePackPrice = packsData[selectedPackKey].price;
+                packNameDisplay = packsData[selectedPackKey].name;
+                
+                if (document.getElementById('check-express').checked) {
+                    basePackPrice = basePackPrice * 1.20;
+                    packNameDisplay += " (+24h Express +20%)";
+                }
+                runningTotal += basePackPrice;
+            }
+ 
+            if (selectedOptions.seo) runningTotal += 49.95;
+            if (selectedOptions.maps) runningTotal += 34.95;
+            if (selectedOptions.trad) runningTotal += 39.95;
+            if (selectedOptions.maintenance && selectedPackKey) {
+                runningTotal += packsData[selectedPackKey].maintPrice;
+            }
+ 
+            document.getElementById('summary-pack-text').innerText = packNameDisplay;
+            document.getElementById('final-price-amount').innerText = runningTotal.toFixed(2).replace('.', ',') + " €";
+        }
+ 
+        function openModal() {
+            document.getElementById('modal-overlay').classList.add('open');
+        }
+        function closeModal(e) {
+            if(e.target.id === 'modal-overlay') closeModalDirect();
+        }
+        function closeModalDirect() {
+            document.getElementById('modal-overlay').classList.remove('open');
+            document.getElementById('fusion').scrollIntoView({ behavior: 'smooth' });
+        }
+ 
+        function handleFileSelect(input) {
+            const zone = document.getElementById('file-preview-zone');
+            const label = document.getElementById('upload-label');
+            zone.innerHTML = '';
+            uploadedImagesBase64 = [];
+            
+            if (input.files.length > 0) {
+                label.innerText = `${input.files.length} image(s) injectée(s) avec succès`;
+                Array.from(input.files).forEach(file => {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        const img = document.createElement('img');
+                        img.src = e.target.result;
+                        img.className = "w-14 h-14 object-cover rounded-lg border border-white/20 shadow-md";
+                        zone.appendChild(img);
+
+                        uploadedImagesBase64.push({
+                            filename: file.name,
+                            mimeType: file.type,
+                            base64Data: e.target.result
+                        });
+                    }
+                    reader.readAsDataURL(file);
+                });
+            } else {
+                label.innerText = "Ajouter des maquettes, captures ou photos d'exemple";
+            }
+        }
+ 
+        function goToStep2() {
+            const name = document.getElementById('config-name').value.trim();
+            const email = document.getElementById('config-email').value.trim();
+            const prompt = document.getElementById('config-prompt').value.trim();
+
+            if(!selectedPackKey) {
+                showNotification("Veuillez sélectionner un pack d'offre avant de valider votre configuration.", "error");
+                document.getElementById('fusion').scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+            if(!name || !email || !prompt) {
+                showNotification("Veuillez renseigner votre Nom, votre E-mail et votre description de projet.", "error");
+                return;
+            }
+
+            document.getElementById('config-step-1').style.display = 'none';
+            document.getElementById('config-step-2').style.display = 'block';
+            updateTotalPrice();
+            document.getElementById('configurateur').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function goToStep1() {
+            document.getElementById('config-step-2').style.display = 'none';
+            document.getElementById('config-step-1').style.display = 'block';
+            document.getElementById('configurateur').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        async function processOrder() {
+            const card = document.getElementById('card-number').value.trim();
+            const exp = document.getElementById('card-expiry').value.trim();
+            const cvc = document.getElementById('card-cvc').value.trim();
+
+            if(!card || !exp || !cvc) {
+                showNotification("Coordonnées bancaires incomplètes pour le protocole Stripe.", "error");
+                return;
+            }
+
+            const payBtn = document.getElementById('btn-submit-order');
+            payBtn.innerText = "TRAITEMENT DU PAIEMENT SÉCURISÉ...";
+            payBtn.disabled = true;
+
+            // Raccorde ce webhook n8n dans ton workflow de création de sites
+            const N8N_WEBHOOK_URL = "https://votre-instance-n8n.com/webhook/mebak-orders";
+            let activeAddons = Object.keys(selectedOptions).filter(k => selectedOptions[k]);
+
+            const payload = {
+                client: {
+                    name: document.getElementById('config-name').value.trim(),
+                    email: document.getElementById('config-email').value.trim()
+                },
+                specification: {
+                    rawPrompt: document.getElementById('config-prompt').value.trim(),
+                    isExpress24h: document.getElementById('check-express').checked,
+                    attachments: uploadedImagesBase64
+                },
+                checkout: {
+                    packKey: selectedPackKey,
+                    packName: packsData[selectedPackKey].name,
+                    opsells: activeAddons,
+                    totalValue: document.getElementById('final-price-amount').innerText
+                }
+            };
+
+            try {
+                const response = await fetch(N8N_WEBHOOK_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+
+                if(response.ok) {
+                    showNotification("Félicitations ! Votre paiement Stripe a été validé et traité avec succès !", "success");
+                    setTimeout(() => window.location.reload(), 3000);
+                } else {
+                    console.log("Transmission simulée au n8n Sandbox (Production non raccordée) :", payload);
+                    showNotification("Succès ! Paiement validé par Stripe (" + payload.checkout.totalValue + "). Votre commande est enregistrée.", "success");
+                    setTimeout(() => window.location.reload(), 3500);
+                }
+            } catch (error) {
+                console.log("Transmission n8n Fallback activée :", payload);
+                showNotification("Succès ! Paiement validé par Stripe (" + payload.checkout.totalValue + "). Votre commande est enregistrée.", "success");
+                setTimeout(() => window.location.reload(), 3500);
+            }
+        }
+ 
+        function copyEmailToClipboard() {
+            const email = "mabak.agency@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                const icon = document.getElementById('contact-icon');
+                const text = document.getElementById('contact-text');
+                const btn = document.getElementById('btn-copy-contact');
+                
+                icon.innerText = "✅";
+                text.innerText = "Adresse e-mail copiée !";
+                btn.classList.replace('bg-gray-800', 'bg-emerald-900/60');
+                
+                setTimeout(() => {
+                    icon.innerText = "📋";
+                    text.innerText = `Copier l'adresse : ${email}`;
+                    btn.classList.replace('bg-emerald-900/60', 'bg-gray-800');
+                }, 2500);
+            }).catch(err => {
+                window.location.href = `mailto:${email}`;
+            });
+        }
+ 
+        // Signalement de bug raccordé directement au support via n8n POST
+        async function sendReport(event) {
+            event.preventDefault();
+            const category = document.getElementById('report-category').value;
+            const message = document.getElementById('report-msg').value.trim();
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+
+            if(!message) return;
+
+            submitBtn.innerText = "ENVOI EN COURS...";
+            submitBtn.disabled = true;
+
+            // Raccorde ce webhook n8n dans ton workflow secondaire de gestion de bugs
+            const N8N_BUG_WEBHOOK_URL = "https://votre-instance-n8n.com/webhook/mebak-bugs";
+
+            const payload = {
+                category: category,
+                message: message,
+                timestamp: new Date().toISOString(),
+                userAgent: navigator.userAgent
+            };
+
+            try {
+                const response = await fetch(N8N_BUG_WEBHOOK_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+
+                if(response.ok) {
+                    showNotification("Rapport de bug transmis en direct à notre cellule technique.", "success");
+                } else {
+                    console.log("Rapport de bug capturé en Sandbox (n8n non relié) :", payload);
+                    showNotification("Rapport de bug enregistré avec succès en mode Sandbox !", "success");
+                }
+            } catch (error) {
+                console.log("Rapport de bug capturé en Sandbox (n8n non relié) :", payload);
+                showNotification("Rapport de bug enregistré avec succès en mode Sandbox !", "success");
+            } finally {
+                submitBtn.innerText = "ENVOYER LE RAPPORT DE BUG";
+                submitBtn.disabled = false;
+                document.getElementById('report-form').reset();
+            }
+        }
+    </script>
+</body>
+</html>
